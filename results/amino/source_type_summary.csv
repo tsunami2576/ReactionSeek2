@@ -1,0 +1,5 @@
+source_type,reaction_count,reaction_share_pct,yield_count,yield_coverage_pct,yield_mean,yield_median,catalyst_presence_pct,solvent_presence_pct,reagent_presence_pct,temperature_presence_pct,time_presence_pct,atmosphere_presence_pct,warning_presence_pct,is_complete_true_pct
+substrate_scope,1889,63.99,1884,99.74,68.05,72.0,96.82,89.62,60.03,86.92,88.57,0.0,5.08,94.92
+optimization,870,29.47,797,91.61,48.84,52.0,98.62,96.9,71.03,95.06,95.06,0.0,100.0,95.17
+isolated_reactions,192,6.5,120,62.5,73.32,81.0,55.73,64.06,58.33,51.04,44.27,0.0,32.29,76.04
+total_synthesis,1,0.03,1,100.0,49.0,49.0,0.0,100.0,100.0,100.0,0.0,0.0,0.0,100.0

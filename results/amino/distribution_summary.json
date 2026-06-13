@@ -1,0 +1,1184 @@
+{
+  "excluded_file_names": [
+    "paper_31_10.1021_acs.joc.8b00279.s001.pdf",
+    "paper_55_10.1021_acs.orglett.1c04334.pdf",
+    "paper_65_10.1007_s11426-023-1746-7.pdf"
+  ],
+  "normalization_notes": {
+    "temperature": "rt/r.t./RT/room temperature/ambient temperature -> room temperature; numeric Celsius spellings normalized to '<n> °C'",
+    "time": "hours/hrs -> h, days -> d, unit spacing and dash style normalized"
+  },
+  "source_type_summary": [
+    {
+      "source_type": "substrate_scope",
+      "reaction_count": 1889,
+      "reaction_share_pct": 63.99,
+      "yield_count": 1884,
+      "yield_coverage_pct": 99.74,
+      "yield_mean": 68.05,
+      "yield_median": 72.0,
+      "catalyst_presence_pct": 96.82,
+      "solvent_presence_pct": 89.62,
+      "reagent_presence_pct": 60.03,
+      "temperature_presence_pct": 86.92,
+      "time_presence_pct": 88.57,
+      "atmosphere_presence_pct": 0.0,
+      "warning_presence_pct": 5.08,
+      "is_complete_true_pct": 94.92
+    },
+    {
+      "source_type": "optimization",
+      "reaction_count": 870,
+      "reaction_share_pct": 29.47,
+      "yield_count": 797,
+      "yield_coverage_pct": 91.61,
+      "yield_mean": 48.84,
+      "yield_median": 52.0,
+      "catalyst_presence_pct": 98.62,
+      "solvent_presence_pct": 96.9,
+      "reagent_presence_pct": 71.03,
+      "temperature_presence_pct": 95.06,
+      "time_presence_pct": 95.06,
+      "atmosphere_presence_pct": 0.0,
+      "warning_presence_pct": 100.0,
+      "is_complete_true_pct": 95.17
+    },
+    {
+      "source_type": "isolated_reactions",
+      "reaction_count": 192,
+      "reaction_share_pct": 6.5,
+      "yield_count": 120,
+      "yield_coverage_pct": 62.5,
+      "yield_mean": 73.32,
+      "yield_median": 81.0,
+      "catalyst_presence_pct": 55.73,
+      "solvent_presence_pct": 64.06,
+      "reagent_presence_pct": 58.33,
+      "temperature_presence_pct": 51.04,
+      "time_presence_pct": 44.27,
+      "atmosphere_presence_pct": 0.0,
+      "warning_presence_pct": 32.29,
+      "is_complete_true_pct": 76.04
+    },
+    {
+      "source_type": "total_synthesis",
+      "reaction_count": 1,
+      "reaction_share_pct": 0.03,
+      "yield_count": 1,
+      "yield_coverage_pct": 100.0,
+      "yield_mean": 49.0,
+      "yield_median": 49.0,
+      "catalyst_presence_pct": 0.0,
+      "solvent_presence_pct": 100.0,
+      "reagent_presence_pct": 100.0,
+      "temperature_presence_pct": 100.0,
+      "time_presence_pct": 0.0,
+      "atmosphere_presence_pct": 0.0,
+      "warning_presence_pct": 0.0,
+      "is_complete_true_pct": 100.0
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "value": "TfOH",
+      "overall_count": 234,
+      "overall_share_pct": 7.93,
+      "substrate_scope_count": 152,
+      "optimization_count": 78,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 2,
+      "value": "Pd(PPh3)4",
+      "overall_count": 184,
+      "overall_share_pct": 6.23,
+      "substrate_scope_count": 183,
+      "optimization_count": 1,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 3,
+      "value": "[Co]",
+      "overall_count": 152,
+      "overall_share_pct": 5.15,
+      "substrate_scope_count": 152,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 4,
+      "value": "[Ir]",
+      "overall_count": 146,
+      "overall_share_pct": 4.95,
+      "substrate_scope_count": 120,
+      "optimization_count": 20,
+      "isolated_reactions_count": 6,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 5,
+      "value": "Ru(bpy)3Cl2·6H2O",
+      "overall_count": 144,
+      "overall_share_pct": 4.88,
+      "substrate_scope_count": 107,
+      "optimization_count": 33,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 6,
+      "value": "4a",
+      "overall_count": 131,
+      "overall_share_pct": 4.44,
+      "substrate_scope_count": 58,
+      "optimization_count": 70,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 7,
+      "value": "1a",
+      "overall_count": 127,
+      "overall_share_pct": 4.3,
+      "substrate_scope_count": 73,
+      "optimization_count": 48,
+      "isolated_reactions_count": 6,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 8,
+      "value": "1",
+      "overall_count": 105,
+      "overall_share_pct": 3.56,
+      "substrate_scope_count": 28,
+      "optimization_count": 72,
+      "isolated_reactions_count": 5,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 9,
+      "value": "3a",
+      "overall_count": 98,
+      "overall_share_pct": 3.32,
+      "substrate_scope_count": 62,
+      "optimization_count": 30,
+      "isolated_reactions_count": 6,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 10,
+      "value": "chiral amine",
+      "overall_count": 92,
+      "overall_share_pct": 3.12,
+      "substrate_scope_count": 59,
+      "optimization_count": 30,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 11,
+      "value": "5b",
+      "overall_count": 88,
+      "overall_share_pct": 2.98,
+      "substrate_scope_count": 58,
+      "optimization_count": 29,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 12,
+      "value": "chiral primary amine catalyst",
+      "overall_count": 80,
+      "overall_share_pct": 2.71,
+      "substrate_scope_count": 75,
+      "optimization_count": 0,
+      "isolated_reactions_count": 5,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 13,
+      "value": "chiral primary amine",
+      "overall_count": 78,
+      "overall_share_pct": 2.64,
+      "substrate_scope_count": 70,
+      "optimization_count": 0,
+      "isolated_reactions_count": 8,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 14,
+      "value": "Amine cat.",
+      "overall_count": 76,
+      "overall_share_pct": 2.57,
+      "substrate_scope_count": 76,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 15,
+      "value": "amine cat.",
+      "overall_count": 76,
+      "overall_share_pct": 2.57,
+      "substrate_scope_count": 76,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 16,
+      "value": "4a/Tf2NH",
+      "overall_count": 68,
+      "overall_share_pct": 2.3,
+      "substrate_scope_count": 44,
+      "optimization_count": 24,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 17,
+      "value": "PhCOCF3",
+      "overall_count": 66,
+      "overall_share_pct": 2.24,
+      "substrate_scope_count": 58,
+      "optimization_count": 7,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 18,
+      "value": "CuL1",
+      "overall_count": 64,
+      "overall_share_pct": 2.17,
+      "substrate_scope_count": 63,
+      "optimization_count": 0,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 19,
+      "value": "cat1·HOTf",
+      "overall_count": 64,
+      "overall_share_pct": 2.17,
+      "substrate_scope_count": 63,
+      "optimization_count": 0,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 20,
+      "value": "Co(dmgH)2Cl2",
+      "overall_count": 62,
+      "overall_share_pct": 2.1,
+      "substrate_scope_count": 43,
+      "optimization_count": 17,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    }
+  ],
+  "top_solvents": [
+    {
+      "rank": 1,
+      "value": "DCM",
+      "overall_count": 462,
+      "overall_share_pct": 15.65,
+      "substrate_scope_count": 351,
+      "optimization_count": 100,
+      "isolated_reactions_count": 11,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 2,
+      "value": "MeCN",
+      "overall_count": 391,
+      "overall_share_pct": 13.25,
+      "substrate_scope_count": 246,
+      "optimization_count": 130,
+      "isolated_reactions_count": 15,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 3,
+      "value": "CHCl3",
+      "overall_count": 269,
+      "overall_share_pct": 9.11,
+      "substrate_scope_count": 183,
+      "optimization_count": 77,
+      "isolated_reactions_count": 9,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 4,
+      "value": "CH3CN",
+      "overall_count": 190,
+      "overall_share_pct": 6.44,
+      "substrate_scope_count": 94,
+      "optimization_count": 85,
+      "isolated_reactions_count": 11,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 5,
+      "value": "CH2Cl2",
+      "overall_count": 153,
+      "overall_share_pct": 5.18,
+      "substrate_scope_count": 81,
+      "optimization_count": 58,
+      "isolated_reactions_count": 13,
+      "total_synthesis_count": 1
+    },
+    {
+      "rank": 6,
+      "value": "DCE",
+      "overall_count": 139,
+      "overall_share_pct": 4.71,
+      "substrate_scope_count": 78,
+      "optimization_count": 55,
+      "isolated_reactions_count": 6,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 7,
+      "value": "PhMe",
+      "overall_count": 137,
+      "overall_share_pct": 4.64,
+      "substrate_scope_count": 108,
+      "optimization_count": 27,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 8,
+      "value": "THF",
+      "overall_count": 110,
+      "overall_share_pct": 3.73,
+      "substrate_scope_count": 56,
+      "optimization_count": 39,
+      "isolated_reactions_count": 14,
+      "total_synthesis_count": 1
+    },
+    {
+      "rank": 9,
+      "value": "MeOH",
+      "overall_count": 76,
+      "overall_share_pct": 2.57,
+      "substrate_scope_count": 42,
+      "optimization_count": 17,
+      "isolated_reactions_count": 16,
+      "total_synthesis_count": 1
+    },
+    {
+      "rank": 10,
+      "value": "EA",
+      "overall_count": 73,
+      "overall_share_pct": 2.47,
+      "substrate_scope_count": 45,
+      "optimization_count": 27,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 11,
+      "value": "DMF",
+      "overall_count": 69,
+      "overall_share_pct": 2.34,
+      "substrate_scope_count": 56,
+      "optimization_count": 12,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 12,
+      "value": "neat",
+      "overall_count": 68,
+      "overall_share_pct": 2.3,
+      "substrate_scope_count": 39,
+      "optimization_count": 25,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 13,
+      "value": "H2O",
+      "overall_count": 59,
+      "overall_share_pct": 2.0,
+      "substrate_scope_count": 16,
+      "optimization_count": 41,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 14,
+      "value": "EtOH",
+      "overall_count": 57,
+      "overall_share_pct": 1.93,
+      "substrate_scope_count": 38,
+      "optimization_count": 15,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 15,
+      "value": "Et2O",
+      "overall_count": 52,
+      "overall_share_pct": 1.76,
+      "substrate_scope_count": 35,
+      "optimization_count": 15,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 16,
+      "value": "1,4-dioxane",
+      "overall_count": 50,
+      "overall_share_pct": 1.69,
+      "substrate_scope_count": 44,
+      "optimization_count": 3,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 1
+    },
+    {
+      "rank": 17,
+      "value": "HFIP",
+      "overall_count": 46,
+      "overall_share_pct": 1.56,
+      "substrate_scope_count": 44,
+      "optimization_count": 0,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 18,
+      "value": "ethyl acetate",
+      "overall_count": 41,
+      "overall_share_pct": 1.39,
+      "substrate_scope_count": 41,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 19,
+      "value": "D2O",
+      "overall_count": 40,
+      "overall_share_pct": 1.36,
+      "substrate_scope_count": 40,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 20,
+      "value": "CHCl3 (0.2 mL)",
+      "overall_count": 27,
+      "overall_share_pct": 0.91,
+      "substrate_scope_count": 27,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    }
+  ],
+  "top_reagents": [
+    {
+      "rank": 1,
+      "value": "NaBH4",
+      "overall_count": 162,
+      "overall_share_pct": 5.49,
+      "substrate_scope_count": 92,
+      "optimization_count": 61,
+      "isolated_reactions_count": 9,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 2,
+      "value": "Additive",
+      "overall_count": 152,
+      "overall_share_pct": 5.15,
+      "substrate_scope_count": 152,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 3,
+      "value": "Oxidant",
+      "overall_count": 152,
+      "overall_share_pct": 5.15,
+      "substrate_scope_count": 152,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 4,
+      "value": "PhCOOH",
+      "overall_count": 107,
+      "overall_share_pct": 3.62,
+      "substrate_scope_count": 75,
+      "optimization_count": 32,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 5,
+      "value": "NaHCO3",
+      "overall_count": 98,
+      "overall_share_pct": 3.32,
+      "substrate_scope_count": 76,
+      "optimization_count": 20,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 6,
+      "value": "2-Nitrotoluene",
+      "overall_count": 82,
+      "overall_share_pct": 2.78,
+      "substrate_scope_count": 58,
+      "optimization_count": 24,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 7,
+      "value": "DIPEA",
+      "overall_count": 73,
+      "overall_share_pct": 2.47,
+      "substrate_scope_count": 62,
+      "optimization_count": 7,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 8,
+      "value": "m-NO2C6H4CO2H",
+      "overall_count": 73,
+      "overall_share_pct": 2.47,
+      "substrate_scope_count": 56,
+      "optimization_count": 17,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 9,
+      "value": "Pimelic acid",
+      "overall_count": 69,
+      "overall_share_pct": 2.34,
+      "substrate_scope_count": 44,
+      "optimization_count": 25,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 10,
+      "value": "2-naphthoic acid",
+      "overall_count": 67,
+      "overall_share_pct": 2.27,
+      "substrate_scope_count": 65,
+      "optimization_count": 0,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 11,
+      "value": "TfOH",
+      "overall_count": 65,
+      "overall_share_pct": 2.2,
+      "substrate_scope_count": 23,
+      "optimization_count": 42,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 12,
+      "value": "Ag2CO3",
+      "overall_count": 63,
+      "overall_share_pct": 2.13,
+      "substrate_scope_count": 44,
+      "optimization_count": 18,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 13,
+      "value": "DMAP",
+      "overall_count": 59,
+      "overall_share_pct": 2.0,
+      "substrate_scope_count": 58,
+      "optimization_count": 1,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 14,
+      "value": "tfoh",
+      "overall_count": 55,
+      "overall_share_pct": 1.86,
+      "substrate_scope_count": 0,
+      "optimization_count": 53,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 15,
+      "value": "P(OEt)3",
+      "overall_count": 54,
+      "overall_share_pct": 1.83,
+      "substrate_scope_count": 44,
+      "optimization_count": 10,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 16,
+      "value": "NaBArF4",
+      "overall_count": 53,
+      "overall_share_pct": 1.8,
+      "substrate_scope_count": 45,
+      "optimization_count": 8,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 17,
+      "value": "Pentanedioic acid",
+      "overall_count": 50,
+      "overall_share_pct": 1.69,
+      "substrate_scope_count": 35,
+      "optimization_count": 14,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 18,
+      "value": "HFIP",
+      "overall_count": 46,
+      "overall_share_pct": 1.56,
+      "substrate_scope_count": 44,
+      "optimization_count": 1,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 19,
+      "value": "PhI(OAc)2",
+      "overall_count": 44,
+      "overall_share_pct": 1.49,
+      "substrate_scope_count": 31,
+      "optimization_count": 13,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 20,
+      "value": "TBABF4",
+      "overall_count": 44,
+      "overall_share_pct": 1.49,
+      "substrate_scope_count": 44,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    }
+  ],
+  "top_temperatures": [
+    {
+      "rank": 1,
+      "value": "room temperature",
+      "overall_count": 1070,
+      "overall_share_pct": 36.25,
+      "substrate_scope_count": 602,
+      "optimization_count": 422,
+      "isolated_reactions_count": 46,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 2,
+      "value": "40 °C",
+      "overall_count": 304,
+      "overall_share_pct": 10.3,
+      "substrate_scope_count": 213,
+      "optimization_count": 85,
+      "isolated_reactions_count": 6,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 3,
+      "value": "25 °C",
+      "overall_count": 260,
+      "overall_share_pct": 8.81,
+      "substrate_scope_count": 251,
+      "optimization_count": 9,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 4,
+      "value": "0 °C",
+      "overall_count": 250,
+      "overall_share_pct": 8.47,
+      "substrate_scope_count": 150,
+      "optimization_count": 92,
+      "isolated_reactions_count": 8,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 5,
+      "value": "-10 °C",
+      "overall_count": 138,
+      "overall_share_pct": 4.67,
+      "substrate_scope_count": 92,
+      "optimization_count": 43,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 6,
+      "value": "60 °C",
+      "overall_count": 134,
+      "overall_share_pct": 4.54,
+      "substrate_scope_count": 88,
+      "optimization_count": 36,
+      "isolated_reactions_count": 10,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 7,
+      "value": "35 °C",
+      "overall_count": 111,
+      "overall_share_pct": 3.76,
+      "substrate_scope_count": 61,
+      "optimization_count": 48,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 8,
+      "value": "50 °C",
+      "overall_count": 95,
+      "overall_share_pct": 3.22,
+      "substrate_scope_count": 71,
+      "optimization_count": 23,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 9,
+      "value": "20 °C",
+      "overall_count": 53,
+      "overall_share_pct": 1.8,
+      "substrate_scope_count": 35,
+      "optimization_count": 17,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 10,
+      "value": "4 °C",
+      "overall_count": 33,
+      "overall_share_pct": 1.12,
+      "substrate_scope_count": 32,
+      "optimization_count": 1,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 11,
+      "value": "-20 °C",
+      "overall_count": 20,
+      "overall_share_pct": 0.68,
+      "substrate_scope_count": 0,
+      "optimization_count": 20,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 12,
+      "value": "0 °C (6 h) then room temperature.",
+      "overall_count": 14,
+      "overall_share_pct": 0.47,
+      "substrate_scope_count": 14,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 13,
+      "value": "80 °C",
+      "overall_count": 13,
+      "overall_share_pct": 0.44,
+      "substrate_scope_count": 9,
+      "optimization_count": 1,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 14,
+      "value": "5 °C",
+      "overall_count": 11,
+      "overall_share_pct": 0.37,
+      "substrate_scope_count": 1,
+      "optimization_count": 10,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 15,
+      "value": "room temperature, then 0 °C",
+      "overall_count": 11,
+      "overall_share_pct": 0.37,
+      "substrate_scope_count": 0,
+      "optimization_count": 11,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 16,
+      "value": "reflux",
+      "overall_count": 9,
+      "overall_share_pct": 0.3,
+      "substrate_scope_count": 0,
+      "optimization_count": 0,
+      "isolated_reactions_count": 8,
+      "total_synthesis_count": 1
+    },
+    {
+      "rank": 17,
+      "value": "40 °C / room temperature.",
+      "overall_count": 8,
+      "overall_share_pct": 0.27,
+      "substrate_scope_count": 8,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 18,
+      "value": "0 °C (6 h), then room temperature.",
+      "overall_count": 7,
+      "overall_share_pct": 0.24,
+      "substrate_scope_count": 0,
+      "optimization_count": 7,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 19,
+      "value": "65 °C",
+      "overall_count": 6,
+      "overall_share_pct": 0.2,
+      "substrate_scope_count": 6,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 20,
+      "value": "room temperature-80 °C",
+      "overall_count": 4,
+      "overall_share_pct": 0.14,
+      "substrate_scope_count": 4,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    }
+  ],
+  "top_times": [
+    {
+      "rank": 1,
+      "value": "12 h",
+      "overall_count": 374,
+      "overall_share_pct": 12.67,
+      "substrate_scope_count": 237,
+      "optimization_count": 129,
+      "isolated_reactions_count": 8,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 2,
+      "value": "24 h",
+      "overall_count": 362,
+      "overall_share_pct": 12.26,
+      "substrate_scope_count": 180,
+      "optimization_count": 175,
+      "isolated_reactions_count": 7,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 3,
+      "value": "48 h",
+      "overall_count": 264,
+      "overall_share_pct": 8.94,
+      "substrate_scope_count": 148,
+      "optimization_count": 107,
+      "isolated_reactions_count": 9,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 4,
+      "value": "36 h",
+      "overall_count": 182,
+      "overall_share_pct": 6.17,
+      "substrate_scope_count": 108,
+      "optimization_count": 72,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 5,
+      "value": "16 h",
+      "overall_count": 76,
+      "overall_share_pct": 2.57,
+      "substrate_scope_count": 43,
+      "optimization_count": 31,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 6,
+      "value": "6 h",
+      "overall_count": 76,
+      "overall_share_pct": 2.57,
+      "substrate_scope_count": 59,
+      "optimization_count": 15,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 7,
+      "value": "60 h",
+      "overall_count": 74,
+      "overall_share_pct": 2.51,
+      "substrate_scope_count": 42,
+      "optimization_count": 32,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 8,
+      "value": "4 h",
+      "overall_count": 73,
+      "overall_share_pct": 2.47,
+      "substrate_scope_count": 53,
+      "optimization_count": 17,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 9,
+      "value": "96 h",
+      "overall_count": 70,
+      "overall_share_pct": 2.37,
+      "substrate_scope_count": 53,
+      "optimization_count": 17,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 10,
+      "value": "24-48 h",
+      "overall_count": 68,
+      "overall_share_pct": 2.3,
+      "substrate_scope_count": 68,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 11,
+      "value": "32 h",
+      "overall_count": 67,
+      "overall_share_pct": 2.27,
+      "substrate_scope_count": 47,
+      "optimization_count": 20,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 12,
+      "value": "5-36 h",
+      "overall_count": 58,
+      "overall_share_pct": 1.96,
+      "substrate_scope_count": 58,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 13,
+      "value": "72 h",
+      "overall_count": 50,
+      "overall_share_pct": 1.69,
+      "substrate_scope_count": 33,
+      "optimization_count": 13,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 14,
+      "value": "35 h",
+      "overall_count": 43,
+      "overall_share_pct": 1.46,
+      "substrate_scope_count": 25,
+      "optimization_count": 17,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 15,
+      "value": "1 h",
+      "overall_count": 42,
+      "overall_share_pct": 1.42,
+      "substrate_scope_count": 37,
+      "optimization_count": 0,
+      "isolated_reactions_count": 5,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 16,
+      "value": "40-72 h",
+      "overall_count": 40,
+      "overall_share_pct": 1.36,
+      "substrate_scope_count": 40,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 17,
+      "value": "2-4 h",
+      "overall_count": 37,
+      "overall_share_pct": 1.25,
+      "substrate_scope_count": 37,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 18,
+      "value": "18 h",
+      "overall_count": 35,
+      "overall_share_pct": 1.19,
+      "substrate_scope_count": 18,
+      "optimization_count": 16,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 19,
+      "value": "20 h",
+      "overall_count": 33,
+      "overall_share_pct": 1.12,
+      "substrate_scope_count": 9,
+      "optimization_count": 23,
+      "isolated_reactions_count": 1,
+      "total_synthesis_count": 0
+    },
+    {
+      "rank": 20,
+      "value": "4-5 h",
+      "overall_count": 28,
+      "overall_share_pct": 0.95,
+      "substrate_scope_count": 28,
+      "optimization_count": 0,
+      "isolated_reactions_count": 0,
+      "total_synthesis_count": 0
+    }
+  ],
+  "top_atmospheres": [],
+  "yield_bins": [
+    {
+      "yield_bin": "0-9",
+      "overall_count": 171,
+      "overall_share_pct": 6.1,
+      "substrate_scope_count": 26,
+      "optimization_count": 140,
+      "isolated_reactions_count": 5,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "10-19",
+      "overall_count": 75,
+      "overall_share_pct": 2.68,
+      "substrate_scope_count": 10,
+      "optimization_count": 61,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "20-29",
+      "overall_count": 107,
+      "overall_share_pct": 3.82,
+      "substrate_scope_count": 44,
+      "optimization_count": 60,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "30-39",
+      "overall_count": 156,
+      "overall_share_pct": 5.57,
+      "substrate_scope_count": 100,
+      "optimization_count": 54,
+      "isolated_reactions_count": 2,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "40-49",
+      "overall_count": 263,
+      "overall_share_pct": 9.39,
+      "substrate_scope_count": 193,
+      "optimization_count": 65,
+      "isolated_reactions_count": 4,
+      "total_synthesis_count": 1
+    },
+    {
+      "yield_bin": "50-59",
+      "overall_count": 304,
+      "overall_share_pct": 10.85,
+      "substrate_scope_count": 231,
+      "optimization_count": 70,
+      "isolated_reactions_count": 3,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "60-69",
+      "overall_count": 321,
+      "overall_share_pct": 11.46,
+      "substrate_scope_count": 246,
+      "optimization_count": 64,
+      "isolated_reactions_count": 11,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "70-79",
+      "overall_count": 457,
+      "overall_share_pct": 16.31,
+      "substrate_scope_count": 355,
+      "optimization_count": 80,
+      "isolated_reactions_count": 22,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "80-89",
+      "overall_count": 499,
+      "overall_share_pct": 17.81,
+      "substrate_scope_count": 349,
+      "optimization_count": 118,
+      "isolated_reactions_count": 32,
+      "total_synthesis_count": 0
+    },
+    {
+      "yield_bin": "90-100",
+      "overall_count": 449,
+      "overall_share_pct": 16.02,
+      "substrate_scope_count": 330,
+      "optimization_count": 85,
+      "isolated_reactions_count": 34,
+      "total_synthesis_count": 0
+    }
+  ]
+}

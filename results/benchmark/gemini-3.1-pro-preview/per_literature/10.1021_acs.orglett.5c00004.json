@@ -1,0 +1,757 @@
+{
+  "literature_key": "10.1021_acs.orglett.5c00004",
+  "pred_count": 106,
+  "gt_count": 107,
+  "schemes": {
+    "canonical": {
+      "pair_count": 106,
+      "matched_gt": 106,
+      "matched_pred": 106,
+      "gt_total": 107,
+      "pred_total": 106,
+      "weighted_confusion": {
+        "tp": 2428.0,
+        "fp": 664.0,
+        "tn": 672.0,
+        "fn": 454.0
+      },
+      "weighted_metrics": {
+        "precision": 0.7853,
+        "recall": 0.8425,
+        "f1": 0.8129
+      },
+      "field_metrics": {
+        "catalysts.amount": {
+          "weight": 1.0,
+          "tp": 174.0,
+          "fp": 6.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 0.9667,
+          "recall": 0.9016,
+          "f1": 0.933
+        },
+        "catalysts.label": {
+          "weight": 1.0,
+          "tp": 187.0,
+          "fp": 9.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.9541,
+          "recall": 0.9842,
+          "f1": 0.9689
+        },
+        "catalysts.name": {
+          "weight": 1.0,
+          "tp": 171.0,
+          "fp": 25.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.8724,
+          "recall": 0.9942,
+          "f1": 0.9293
+        },
+        "catalysts.smiles": {
+          "weight": 3.0,
+          "tp": 44.0,
+          "fp": 19.0,
+          "tn": 32.0,
+          "fn": 101.0,
+          "precision": 0.6984,
+          "recall": 0.3034,
+          "f1": 0.4231
+        },
+        "conditions.atmosphere": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 88.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "conditions.solvents": {
+          "weight": 1.0,
+          "tp": 63.0,
+          "fp": 28.0,
+          "tn": 0.0,
+          "fn": 16.0,
+          "precision": 0.6923,
+          "recall": 0.7975,
+          "f1": 0.7412
+        },
+        "conditions.temperature": {
+          "weight": 1.0,
+          "tp": 79.0,
+          "fp": 27.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.7453,
+          "recall": 0.9875,
+          "f1": 0.8495
+        },
+        "conditions.time": {
+          "weight": 1.0,
+          "tp": 106.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 1.0,
+          "recall": 0.9907,
+          "f1": 0.9953
+        },
+        "products.label": {
+          "weight": 1.0,
+          "tp": 104.0,
+          "fp": 2.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.9811,
+          "recall": 0.9905,
+          "f1": 0.9858
+        },
+        "products.smiles": {
+          "weight": 3.0,
+          "tp": 62.0,
+          "fp": 42.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5962,
+          "recall": 0.9538,
+          "f1": 0.7337
+        },
+        "products.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 99.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "products.yield_str": {
+          "weight": 1.0,
+          "tp": 60.0,
+          "fp": 44.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5769,
+          "recall": 0.9524,
+          "f1": 0.7186
+        },
+        "products.yield_value": {
+          "weight": 1.0,
+          "tp": 60.0,
+          "fp": 44.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5769,
+          "recall": 0.9524,
+          "f1": 0.7186
+        },
+        "reactants.amount": {
+          "weight": 1.0,
+          "tp": 208.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 6.0,
+          "precision": 1.0,
+          "recall": 0.972,
+          "f1": 0.9858
+        },
+        "reactants.label": {
+          "weight": 1.0,
+          "tp": 187.0,
+          "fp": 25.0,
+          "tn": 0.0,
+          "fn": 2.0,
+          "precision": 0.8821,
+          "recall": 0.9894,
+          "f1": 0.9327
+        },
+        "reactants.smarts": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 36.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.smiles": {
+          "weight": 3.0,
+          "tp": 131.0,
+          "fp": 61.0,
+          "tn": 0.0,
+          "fn": 22.0,
+          "precision": 0.6823,
+          "recall": 0.8562,
+          "f1": 0.7594
+        },
+        "reactants.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.yield_str": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reagents.amount": {
+          "weight": 1.0,
+          "tp": 88.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 1.0,
+          "recall": 0.8224,
+          "f1": 0.9026
+        },
+        "reagents.label": {
+          "weight": 1.0,
+          "tp": 78.0,
+          "fp": 28.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.7358,
+          "recall": 0.9873,
+          "f1": 0.8432
+        },
+        "reagents.name": {
+          "weight": 2.0,
+          "tp": 76.0,
+          "fp": 30.0,
+          "tn": 0.0,
+          "fn": 0.0,
+          "precision": 0.717,
+          "recall": 1.0,
+          "f1": 0.8352
+        },
+        "reagents.smiles": {
+          "weight": 3.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 7.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "no_stereo": {
+      "pair_count": 106,
+      "matched_gt": 106,
+      "matched_pred": 106,
+      "gt_total": 107,
+      "pred_total": 106,
+      "weighted_confusion": {
+        "tp": 2428.0,
+        "fp": 664.0,
+        "tn": 672.0,
+        "fn": 454.0
+      },
+      "weighted_metrics": {
+        "precision": 0.7853,
+        "recall": 0.8425,
+        "f1": 0.8129
+      },
+      "field_metrics": {
+        "catalysts.amount": {
+          "weight": 1.0,
+          "tp": 174.0,
+          "fp": 6.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 0.9667,
+          "recall": 0.9016,
+          "f1": 0.933
+        },
+        "catalysts.label": {
+          "weight": 1.0,
+          "tp": 187.0,
+          "fp": 9.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.9541,
+          "recall": 0.9842,
+          "f1": 0.9689
+        },
+        "catalysts.name": {
+          "weight": 1.0,
+          "tp": 171.0,
+          "fp": 25.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.8724,
+          "recall": 0.9942,
+          "f1": 0.9293
+        },
+        "catalysts.smiles": {
+          "weight": 3.0,
+          "tp": 44.0,
+          "fp": 19.0,
+          "tn": 32.0,
+          "fn": 101.0,
+          "precision": 0.6984,
+          "recall": 0.3034,
+          "f1": 0.4231
+        },
+        "conditions.atmosphere": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 88.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "conditions.solvents": {
+          "weight": 1.0,
+          "tp": 63.0,
+          "fp": 28.0,
+          "tn": 0.0,
+          "fn": 16.0,
+          "precision": 0.6923,
+          "recall": 0.7975,
+          "f1": 0.7412
+        },
+        "conditions.temperature": {
+          "weight": 1.0,
+          "tp": 79.0,
+          "fp": 27.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.7453,
+          "recall": 0.9875,
+          "f1": 0.8495
+        },
+        "conditions.time": {
+          "weight": 1.0,
+          "tp": 106.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 1.0,
+          "recall": 0.9907,
+          "f1": 0.9953
+        },
+        "products.label": {
+          "weight": 1.0,
+          "tp": 104.0,
+          "fp": 2.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.9811,
+          "recall": 0.9905,
+          "f1": 0.9858
+        },
+        "products.smiles": {
+          "weight": 3.0,
+          "tp": 62.0,
+          "fp": 42.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5962,
+          "recall": 0.9538,
+          "f1": 0.7337
+        },
+        "products.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 99.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "products.yield_str": {
+          "weight": 1.0,
+          "tp": 60.0,
+          "fp": 44.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5769,
+          "recall": 0.9524,
+          "f1": 0.7186
+        },
+        "products.yield_value": {
+          "weight": 1.0,
+          "tp": 60.0,
+          "fp": 44.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.5769,
+          "recall": 0.9524,
+          "f1": 0.7186
+        },
+        "reactants.amount": {
+          "weight": 1.0,
+          "tp": 208.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 6.0,
+          "precision": 1.0,
+          "recall": 0.972,
+          "f1": 0.9858
+        },
+        "reactants.label": {
+          "weight": 1.0,
+          "tp": 187.0,
+          "fp": 25.0,
+          "tn": 0.0,
+          "fn": 2.0,
+          "precision": 0.8821,
+          "recall": 0.9894,
+          "f1": 0.9327
+        },
+        "reactants.smarts": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 36.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.smiles": {
+          "weight": 3.0,
+          "tp": 131.0,
+          "fp": 61.0,
+          "tn": 0.0,
+          "fn": 22.0,
+          "precision": 0.6823,
+          "recall": 0.8562,
+          "f1": 0.7594
+        },
+        "reactants.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.yield_str": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reagents.amount": {
+          "weight": 1.0,
+          "tp": 88.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 1.0,
+          "recall": 0.8224,
+          "f1": 0.9026
+        },
+        "reagents.label": {
+          "weight": 1.0,
+          "tp": 78.0,
+          "fp": 28.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.7358,
+          "recall": 0.9873,
+          "f1": 0.8432
+        },
+        "reagents.name": {
+          "weight": 2.0,
+          "tp": 76.0,
+          "fp": 30.0,
+          "tn": 0.0,
+          "fn": 0.0,
+          "precision": 0.717,
+          "recall": 1.0,
+          "f1": 0.8352
+        },
+        "reagents.smiles": {
+          "weight": 3.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 7.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    "soft": {
+      "pair_count": 106,
+      "matched_gt": 106,
+      "matched_pred": 106,
+      "gt_total": 107,
+      "pred_total": 106,
+      "weighted_confusion": {
+        "tp": 2912.0,
+        "fp": 180.0,
+        "tn": 701.0,
+        "fn": 426.0
+      },
+      "weighted_metrics": {
+        "precision": 0.9418,
+        "recall": 0.8724,
+        "f1": 0.9058
+      },
+      "field_metrics": {
+        "catalysts.amount": {
+          "weight": 1.0,
+          "tp": 174.0,
+          "fp": 6.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 0.9667,
+          "recall": 0.9016,
+          "f1": 0.933
+        },
+        "catalysts.label": {
+          "weight": 1.0,
+          "tp": 195.0,
+          "fp": 1.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.9949,
+          "recall": 0.9848,
+          "f1": 0.9898
+        },
+        "catalysts.name": {
+          "weight": 1.0,
+          "tp": 181.0,
+          "fp": 15.0,
+          "tn": 0.0,
+          "fn": 0.0,
+          "precision": 0.9235,
+          "recall": 1.0,
+          "f1": 0.9602
+        },
+        "catalysts.smiles": {
+          "weight": 3.0,
+          "tp": 61.0,
+          "fp": 2.0,
+          "tn": 41.0,
+          "fn": 92.0,
+          "precision": 0.9683,
+          "recall": 0.3987,
+          "f1": 0.5648
+        },
+        "conditions.atmosphere": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 88.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "conditions.solvents": {
+          "weight": 1.0,
+          "tp": 79.0,
+          "fp": 12.0,
+          "tn": 0.0,
+          "fn": 16.0,
+          "precision": 0.8681,
+          "recall": 0.8316,
+          "f1": 0.8495
+        },
+        "conditions.temperature": {
+          "weight": 1.0,
+          "tp": 100.0,
+          "fp": 6.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.9434,
+          "recall": 0.9901,
+          "f1": 0.9662
+        },
+        "conditions.time": {
+          "weight": 1.0,
+          "tp": 106.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 1.0,
+          "recall": 0.9907,
+          "f1": 0.9953
+        },
+        "products.label": {
+          "weight": 1.0,
+          "tp": 104.0,
+          "fp": 2.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.9811,
+          "recall": 0.9905,
+          "f1": 0.9858
+        },
+        "products.smiles": {
+          "weight": 3.0,
+          "tp": 100.0,
+          "fp": 4.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.9615,
+          "recall": 0.9709,
+          "f1": 0.9662
+        },
+        "products.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 101.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "products.yield_str": {
+          "weight": 1.0,
+          "tp": 87.0,
+          "fp": 17.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.8365,
+          "recall": 0.9667,
+          "f1": 0.8969
+        },
+        "products.yield_value": {
+          "weight": 1.0,
+          "tp": 87.0,
+          "fp": 17.0,
+          "tn": 0.0,
+          "fn": 3.0,
+          "precision": 0.8365,
+          "recall": 0.9667,
+          "f1": 0.8969
+        },
+        "reactants.amount": {
+          "weight": 1.0,
+          "tp": 202.0,
+          "fp": 6.0,
+          "tn": 0.0,
+          "fn": 6.0,
+          "precision": 0.9712,
+          "recall": 0.9712,
+          "f1": 0.9712
+        },
+        "reactants.label": {
+          "weight": 1.0,
+          "tp": 199.0,
+          "fp": 13.0,
+          "tn": 0.0,
+          "fn": 2.0,
+          "precision": 0.9387,
+          "recall": 0.99,
+          "f1": 0.9637
+        },
+        "reactants.smarts": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 36.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.smiles": {
+          "weight": 3.0,
+          "tp": 184.0,
+          "fp": 8.0,
+          "tn": 0.0,
+          "fn": 22.0,
+          "precision": 0.9583,
+          "recall": 0.8932,
+          "f1": 0.9246
+        },
+        "reactants.stereo": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reactants.yield_str": {
+          "weight": 1.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 166.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "reagents.amount": {
+          "weight": 1.0,
+          "tp": 88.0,
+          "fp": 0.0,
+          "tn": 0.0,
+          "fn": 19.0,
+          "precision": 1.0,
+          "recall": 0.8224,
+          "f1": 0.9026
+        },
+        "reagents.label": {
+          "weight": 1.0,
+          "tp": 91.0,
+          "fp": 15.0,
+          "tn": 0.0,
+          "fn": 1.0,
+          "precision": 0.8585,
+          "recall": 0.9891,
+          "f1": 0.9192
+        },
+        "reagents.name": {
+          "weight": 2.0,
+          "tp": 92.0,
+          "fp": 14.0,
+          "tn": 0.0,
+          "fn": 0.0,
+          "precision": 0.8679,
+          "recall": 1.0,
+          "f1": 0.9293
+        },
+        "reagents.smiles": {
+          "weight": 3.0,
+          "tp": 0.0,
+          "fp": 0.0,
+          "tn": 7.0,
+          "fn": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "dataset": "amino",
+  "literature_count": 71,
+  "reaction_row_count": 323,
+  "normalized_reaction_count": 2872,
+  "extracted_image_count": 2007,
+  "zero_normalized_literature_count": 3,
+  "normalized_reaction_stats_per_literature": {
+    "min": 0,
+    "max": 97,
+    "mean": 40.45,
+    "median": 41
+  },
+  "source_type_counts": {
+    "substrate_scope": 1813,
+    "optimization": 866,
+    "isolated_reactions": 192,
+    "total_synthesis": 1
+  },
+  "yield_stats": {
+    "count": 2722,
+    "mean": 63.19,
+    "median": 70.0,
+    "min": 0.0,
+    "max": 99.0
+  },
+  "top_catalysts": [
+    [
+      "TfOH",
+      234
+    ],
+    [
+      "Pd(PPh3)4",
+      184
+    ],
+    [
+      "[Ir]",
+      146
+    ],
+    [
+      "Ru(bpy)3Cl2·6H2O",
+      144
+    ],
+    [
+      "4a",
+      131
+    ],
+    [
+      "1a",
+      127
+    ],
+    [
+      "1",
+      105
+    ],
+    [
+      "3a",
+      98
+    ],
+    [
+      "chiral amine",
+      92
+    ],
+    [
+      "5b",
+      88
+    ],
+    [
+      "chiral primary amine catalyst",
+      80
+    ],
+    [
+      "chiral primary amine",
+      78
+    ],
+    [
+      "amine cat.",
+      76
+    ],
+    [
+      "[Co]",
+      76
+    ],
+    [
+      "4a/Tf2NH",
+      68
+    ],
+    [
+      "PhCOCF3",
+      66
+    ],
+    [
+      "cat1·HOTf",
+      64
+    ],
+    [
+      "CuL1",
+      64
+    ],
+    [
+      "Co(dmgH)2Cl2",
+      62
+    ],
+    [
+      "1b/TfOH",
+      60
+    ]
+  ],
+  "top_solvents": [
+    [
+      "DCM",
+      292
+    ],
+    [
+      "MeCN",
+      284
+    ],
+    [
+      "CHCl3",
+      231
+    ],
+    [
+      "CH3CN",
+      138
+    ],
+    [
+      "PhMe",
+      137
+    ],
+    [
+      "DCE",
+      119
+    ],
+    [
+      "CH2Cl2",
+      101
+    ],
+    [
+      "THF",
+      93
+    ],
+    [
+      "MeOH",
+      75
+    ],
+    [
+      "EA",
+      73
+    ],
+    [
+      "DMF",
+      59
+    ],
+    [
+      "neat",
+      55
+    ],
+    [
+      "1,4-dioxane",
+      50
+    ],
+    [
+      "Et2O",
+      48
+    ],
+    [
+      "ethyl acetate",
+      41
+    ],
+    [
+      "D2O",
+      39
+    ],
+    [
+      "HFIP",
+      35
+    ],
+    [
+      "H2O",
+      32
+    ],
+    [
+      "CHCl3 (0.2 mL)",
+      27
+    ],
+    [
+      "MeOD",
+      25
+    ]
+  ],
+  "top_reagents": [
+    [
+      "NaBH4",
+      162
+    ],
+    [
+      "PhCOOH",
+      107
+    ],
+    [
+      "NaHCO3",
+      98
+    ],
+    [
+      "2-Nitrotoluene",
+      82
+    ],
+    [
+      "Oxidant",
+      76
+    ],
+    [
+      "Additive",
+      76
+    ],
+    [
+      "m-NO2C6H4CO2H",
+      73
+    ],
+    [
+      "DIPEA",
+      73
+    ],
+    [
+      "Pimelic acid",
+      69
+    ],
+    [
+      "2-naphthoic acid",
+      67
+    ],
+    [
+      "TfOH",
+      65
+    ],
+    [
+      "Ag2CO3",
+      63
+    ],
+    [
+      "DMAP",
+      59
+    ],
+    [
+      "tfoh",
+      55
+    ],
+    [
+      "P(OEt)3",
+      54
+    ],
+    [
+      "NaBArF4",
+      53
+    ],
+    [
+      "Pentanedioic acid",
+      50
+    ],
+    [
+      "HFIP",
+      46
+    ],
+    [
+      "PhI(OAc)2",
+      44
+    ],
+    [
+      "TBABF4",
+      44
+    ]
+  ]
+}

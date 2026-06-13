@@ -1,0 +1,79 @@
+{
+  "model": "aligned13",
+  "gt_dataset": "aligned13_gt_aligned",
+  "literatures_evaluated": 13,
+  "scheme_summary": {
+    "canonical": {
+      "weighted_confusion": {
+        "tp": 9100.0,
+        "fp": 5265.0,
+        "tn": 9371.0,
+        "fn": 2058.0
+      },
+      "weighted_metrics": {
+        "precision": 0.6335,
+        "recall": 0.8156,
+        "f1": 0.7131
+      }
+    },
+    "no_stereo": {
+      "weighted_confusion": {
+        "tp": 9498.0,
+        "fp": 4874.0,
+        "tn": 9370.0,
+        "fn": 2051.0
+      },
+      "weighted_metrics": {
+        "precision": 0.6609,
+        "recall": 0.8224,
+        "f1": 0.7328
+      }
+    },
+    "soft": {
+      "weighted_confusion": {
+        "tp": 12745.0,
+        "fp": 1865.0,
+        "tn": 9405.0,
+        "fn": 1813.0
+      },
+      "weighted_metrics": {
+        "precision": 0.8723,
+        "recall": 0.8755,
+        "f1": 0.8739
+      }
+    }
+  },
+  "diagnostic_policy": {
+    "ignore_unmatched_predictions": true,
+    "ignore_prediction_only_fields": true,
+    "prediction_field_alignment": [
+      "products.yield_str|yield_value -> products.yield",
+      "conditions.other(light hints) -> conditions.light_condition"
+    ]
+  },
+  "weights": {
+    "default_field_weight": 1,
+    "smiles_weight": 3,
+    "reagents.name_weight": 2
+  },
+  "field_matching": {
+    "non_smiles": "exact_or_llm_equivalent",
+    "llm_arbiter_enabled": false,
+    "llm_model": "deepseek-v4-flash"
+  },
+  "reaction_pairing": {
+    "unified_threshold": 0.0
+  },
+  "field_metrics_summary_path": "field_metrics_summary.csv",
+  "llm_arbiter_usage": {
+    "enabled": false,
+    "model": "deepseek-v4-flash",
+    "base_url": null,
+    "request_count": 0,
+    "cache_hits": 0,
+    "field_cache_hits": 5203,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0
+  }
+}
